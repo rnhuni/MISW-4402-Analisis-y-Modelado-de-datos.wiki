@@ -1,1 +1,1 @@
-* [Entrega 1: Entendimiento de datos](Entrega-1:-Entendimiento-de-datos)
+* [Entrega 1: Entendimiento de datos](https://github.com/rnhuni/MISW-4402-Analisis-y-Modelado-de-datos/wiki/Entrega-1:-Entendimiento-de-datos)
