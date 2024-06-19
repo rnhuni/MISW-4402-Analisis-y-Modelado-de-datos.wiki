@@ -10,11 +10,11 @@
 3. Hay 3 variables de tipo entero, 3 de tipo flotante y 3 de tipo caracter, de las cuales las podemos agrupar: en 7 variable numéricas (TransaccionProductoID, ProductoID, ClienteID, InvoiceID, ProveedorID, OrdenDeCompraID y Cantidad) 1 categorica (TipoTransaccionID) y una de tipo Fecha (FechaTransaccion)  
 
 ## 2. Resultado del análisis de calidad de datos:
-1. El 96.5% de los registros tienen los campos ProveedorID y OrdenDeCompraID Vacíos
+1. El 0% de los datos está vacío.
 
 2. El 15% de los registros están duplicados
 
-3. La mayoría de las cantidades son negativas lo que coincide con que la mayoría de las transacciones son de tipo 10, lo cuál tiene sentido.La mayoría de las cantidades son negativas lo que coincide con que la mayoría de las transacciones son de tipo 10, lo cuál tiene sentido.
+3. La mayoría de las cantidades son negativas lo que coincide con que la mayoría de las transacciones son de tipo 10, lo cuál tiene sentido.La mayoría de las cantidades son negativas lo que coincide con que la mayoría de las transacciones son de tipo 10, lo cuál tiene sentido. Por otro lado, el  96.5% de los registros tienen los campos ProveedorID y OrdenDeCompraID vacíos.
 
 4. Se encuentra la utilización de distintos tipos de datos para la representación de identificadores de entidades lo cuál puede indicar un error. Un porcentaje de las variables ClienteID e InvoiceID tienen cero como valor lo cuál al ser referencias de otras entidades, no debería ser posible. Más del 30% de las fechas no cumplen con el estándar especificado
 
