@@ -1,6 +1,6 @@
 ## Código de la entrega:
-[Notebook](https://github.com/rnhuni/MISW-4402-Analisis-y-Modelado-de-datos/blob/main/Entrega_1_entendimiento.ipynb)
-[Reporte de perfilamiento](https://github.com/rnhuni/MISW-4402-Analisis-y-Modelado-de-datos/blob/main/reporte_prefilamiento.html)
+- [Notebook](https://github.com/rnhuni/MISW-4402-Analisis-y-Modelado-de-datos/blob/main/Entrega_1_entendimiento.ipynb)
+- [Reporte de perfilamiento](https://github.com/rnhuni/MISW-4402-Analisis-y-Modelado-de-datos/blob/main/reporte_prefilamiento.html)
 
 ## 1. Perfilamiento de datos:
 1. Hay 204.292 registros de movimientos y 9 variables para analizar.
