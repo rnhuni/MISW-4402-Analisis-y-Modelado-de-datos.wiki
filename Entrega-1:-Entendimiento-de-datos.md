@@ -4,7 +4,7 @@
 ## 1. Perfilamiento de datos:
 1. Hay 204.292 y 9 variables para analizar
 
-2. En la tabla de movimientos tenemos información relacionada con el producto, la cantidad movida, la fecha y otras entidades relevantes como clientes, proveedores y ordenes de compra y cada fila de representa un movimiento específico de un producto fruto de la ejecución de una determinada transacción.
+2. En la tabla de movimientos tenemos información relacionada con el producto, la cantidad modificada, la fecha y otras entidades relevantes como clientes, proveedores y ordenes de compra y cada fila de representa un movimiento específico de un producto fruto de la ejecución de una determinada transacción.
 
 3. Hay 3 variables de tipo entero, 3 de tipo flotante y 3 de tipo caracter, de las cuales las podemos agrupar: en 7 variable numéricas (TransaccionProductoID, ProductoID, ClienteID, InvoiceID, ProveedorID, OrdenDeCompraID y Cantidad) 1 categorica (TipoTransaccionID) y una de tipo Fecha (FechaTransaccion)  
 
