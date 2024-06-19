@@ -19,7 +19,7 @@
 
 ## 3. Conclusión del entendimiento de datos
 
-### Reglas de negocio:**
+### Cumplimiento de las reglas de negocio:
 
 1. La regla 1 no es cierta ya que la cantidad máxima de productos movidos es menor al número informado.
 
