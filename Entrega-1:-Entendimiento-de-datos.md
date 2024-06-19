@@ -3,7 +3,7 @@
 [Reporte de perfilamiento](https://github.com/rnhuni/MISW-4402-Analisis-y-Modelado-de-datos/blob/main/reporte_prefilamiento.html)
 
 ## 1. Perfilamiento de datos:
-1. Hay 204.292 y 9 variables para analizar
+1. Hay 204.292 registros de movimientos y 9 variables para analizar.
 
 2. En la tabla de movimientos tenemos información relacionada con el producto, la cantidad modificada, la fecha y otras entidades relevantes como clientes, proveedores y ordenes de compra y cada fila de representa un movimiento específico de un producto fruto de la ejecución de una determinada transacción.
 
