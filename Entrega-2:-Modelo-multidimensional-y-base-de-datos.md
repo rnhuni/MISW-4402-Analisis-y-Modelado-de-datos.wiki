@@ -7,8 +7,63 @@ El modelo multidimensional propuesto, tiene una granularidad a nivel de siniestr
 ![Diagrama ER de base de datos (pata de gallo)](https://github.com/rnhuni/MISW-4402-Analisis-y-Modelado-de-datos/assets/124000087/80f92102-59d2-42b0-8ea3-4ace1e3e3a27)
 
 ## 2. Sentencias SQL para la creación de las tablas
+Aparte de crear las tablas de Cliente y Hecho_Movimiento, tuve que agregar las tablas Proveedor y TipoTransaccion a demás de modificar las claves primarias de las tablas Fecha y Producto
 ```sql
-CREATE TABLE
+USE Estudiante_58_202413;
+
+ALTER TABLE Fecha
+DROP PRIMARY KEY,
+ADD COLUMN ID_Fecha SMALLINT PRIMARY KEY;
+
+ALTER TABLE Producto
+DROP PRIMARY KEY,
+ADD COLUMN ID_Producto_DWH SMALLINT PRIMARY KEY;
+
+CREATE TABLE Cliente (
+    ID_Cliente_DWH SMALLINT,
+    ID_Cliente_T SMALLINT,
+    Nombre VARCHAR(100),
+    ClienteFactura VARCHAR(100),
+    ID_CiudadEntrega_DWH SMALLINT,
+    LimiteCredito FLOAT,
+    FechaAperturaCuenta DATETIME,
+    DiasPago INT,
+    NombreGrupoCompra VARCHAR(100),
+    NombreCategoria VARCHAR(100),
+    PRIMARY KEY(ID_Cliente_DWH)
+);
+
+CREATE TABLE Proveedor (
+    ID_Proveedor_DWH SMALLINT,
+    ID_Proveedor_T SMALLINT,
+    Nombre VARCHAR(100),
+    Categoria VARCHAR(100),
+    Contacto_principal VARCHAR(100),
+    Dias_pago INT,
+    Codigo_postal VARCHAR(10),
+    PRIMARY KEY(ID_Proveedor_DWH)
+);
+
+CREATE TABLE TipoTransaccion (
+    ID_Tipo_transaccion_DWH SMALLINT,
+    ID_Tipo_transaccion_T SMALLINT,
+    Tipo VARCHAR(100),
+    PRIMARY KEY(ID_Tipo_transaccion_DWH)
+);
+
+CREATE TABLE Hecho_Movimiento (
+    ID_Fecha SMALLINT,
+    ID_Producto_DWH SMALLINT,
+    ID_Proveedor_DWH SMALLINT,
+    ID_Cliente_DWH SMALLINT,
+    ID_Tipo_transaccion_DWH SMALLINT,
+    Cantidad INT,
+    FOREIGN KEY (ID_Fecha) REFERENCES Fecha(ID_Fecha),
+    FOREIGN KEY (ID_Producto_DWH) REFERENCES Producto(ID_Producto_DWH),
+    FOREIGN KEY (ID_Proveedor_DWH) REFERENCES Proveedor(ID_Proveedor_DWH),
+    FOREIGN KEY (ID_Cliente_DWH) REFERENCES Cliente(ID_Cliente_DWH),
+    FOREIGN KEY (ID_Tipo_transaccion_DWH) REFERENCES TipoTransaccion(ID_Tipo_transaccion_DWH)
+);
 ```
 
 ## 3. Sentencias SQL para la inserción de datos en las tablas
