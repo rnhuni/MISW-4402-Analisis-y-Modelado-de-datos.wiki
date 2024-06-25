@@ -7,7 +7,7 @@ El modelo multidimensional propuesto, tiene una granularidad a nivel de siniestr
 ![Diagrama ER de base de datos (pata de gallo)](https://github.com/rnhuni/MISW-4402-Analisis-y-Modelado-de-datos/assets/124000087/80f92102-59d2-42b0-8ea3-4ace1e3e3a27)
 
 ## 2. Sentencias SQL para la creación de las tablas
-Aparte de crear las tablas de Cliente y Hecho_Movimiento, tuve que agregar las tablas Proveedor y TipoTransaccion a demás de modificar las claves primarias de las tablas Fecha y Producto
+Aparte de crear las tablas de Cliente y Hecho_Movimiento, tuve que agregar las tablas Proveedor y TipoTransaccion a demás de modificar las claves primarias de las tablas Fecha y Producto para que el esquema de la base de datos se parezca al gráfico
 ```sql
 USE Estudiante_58_202413;
 
