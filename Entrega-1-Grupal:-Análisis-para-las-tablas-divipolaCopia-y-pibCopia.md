@@ -39,7 +39,7 @@
   - Los valores de pbi parecen consistentes, ya que los valores máximos, mínimos y media indican una progresión año tras año lo cuál es consistente con el reflejo de un crecimiento de la región. Tampoco se encuentran valores negativos ni diferencias entre la cantidad de datos únicos. 
 3. Validez:
   - La variable CodigoDepartamento(DIVIPOLA) contiene 1 valores cero lo cuál puede ser un error.
-  - Los valores de la variable DEPARTAMENTOS en muchos casos son inexistentes o están mal escritos.
+  - Los valores de la variable DEPARTAMENTOS en muchos casos son inválidos o están mal escritos.
 
 ## 3. Conclusión del entendimiento de datos:
 ### Tabla divipolaCopia
