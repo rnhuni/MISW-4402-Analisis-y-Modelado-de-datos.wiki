@@ -71,5 +71,5 @@ Con los datos ofrecidos, no es posible ya que falta información de períodos y 
 Una fila promedio contiene una secuencia histórica de datos de PBI que van desde el 2006 al 2008 y del 2010 al 2014 para un determinado departamento.
 #### Lista de preguntas:
 1. ¿Cuál es la unidad y moneda utilizadas para representar los datos de PBI?
-2. ¿Porqué razón faltan datos del 2009?
+2. ¿Porqué razón faltan datos del 2009 y desde el 2015 en adelante?
 3. ¿Porqué están mal cargados los datos de la variable DEPARTAMENTOS? ¿La carga la realizaron en forma manual o tienen problemas de integración de servicios o aplicaciones?
