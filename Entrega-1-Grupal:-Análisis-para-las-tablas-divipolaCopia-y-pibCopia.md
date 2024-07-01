@@ -26,10 +26,9 @@
   - No hay consistencia en la forma de nombrar las variables
  
 3. Validez:
-  - La variable CodigoDepartamento(DIVIPOLA) contiene 1 valores cero lo cuál puede ser un error.
-  - Los valores de la variable DEPARTAMENTOS en muchos casos son inexistentes o están mal escritos.
+  - El 1,5% de los valores de longitud es cero, lo cuál no es inválido considerando las proyecciones más comunes.
+  - El valor de la variable Nombre Municipio es siempre el mismo lo cuál erróneo considerando el resto de los datos de población.
  
-
 ### Tabla pibCopia
 1. Completitud : El 0% de los datos está vacío.
 2. Unicidad: hay 10 registros duplicados.
@@ -39,18 +38,17 @@
   - La cantidad de códigos y nombres de departamentos, es consistente.
   - Los valores de pbi parecen consistentes, ya que los valores máximos, mínimos y media indican una progresión año tras año lo cuál es consistente con el reflejo de un crecimiento de la región. Tampoco se encuentran valores negativos ni diferencias entre la cantidad de datos únicos. 
 3. Validez:
-  - El 1,5% de los valores de longitud es cero, lo cuál no es inválido considerando las proyecciones más comunes.
-  - El valor de la variable Nombre Municipio es siempre el mismo lo cuál erróneo considerando el resto de los datos de población.
+  - La variable CodigoDepartamento(DIVIPOLA) contiene 1 valores cero lo cuál puede ser un error.
+  - Los valores de la variable DEPARTAMENTOS en muchos casos son inexistentes o están mal escritos.
 
 ## 3. Conclusión del entendimiento de datos:
 ### Tabla divipolaCopia
 #### Cumplimiento de las reglas de negocio:
-1. Hay informacion del PIB para los 32 departamentos desde 2005 hasta 2018: no aplica
+1. Hay información del PIB para los 32 departamentos desde 2005 hasta 2018: no aplica
 2. Se tiene la información de proyecciones de vida por género y edad para los 32 departamentos desde 2005 hasta 2015: no aplica
 3. El total de hombres de valle del cauca para 2014 es 2110069: No aplica
 4. Hay información de 605.448 vuelos entre 2004 y 2018 y de 865 aeropuertos construidos desde 2013 hasta 2020: No aplica
 5. Hay información de 7879 centros poblados: es cierto porque hay 7879 valores distintos en la variable Código Centro Poblado. Sin embargo la información del resto de las variables no es consistente
-
 
 #### Justificación
 Puede ser posible siempre y cuando se corrijan los errores e inconsistencias reportadas las cuales son muchas como se detalla en el análisis. 
