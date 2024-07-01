@@ -18,7 +18,7 @@
 3. Consistencia: 
   - No hay consistencia en el uso de mayúsculas o minúsculas en la descripción de los nombres. 
   - El código de departamento siempre es el mismo (41) pero su nombre cambia lo cuál no es consistente.
-  - La variable Nombre Municipio tiene 1 solo valores en todas las muestras, en cambio la variable Código Municipio tiene 1121 valores distintos
+  - La variable Nombre Municipio tiene 1 solo valor en todas las muestras, en cambio la variable Código Municipio tiene 1121 valores distintos lo cuál no es consistente.
   - No hay consistencia entre las variables código y nombre del centro poblado, ya que el primero 7879 hay valores distintos y en el segundo solo 5512.
   - El 96% de los valores de la variable Nombre Distrito están vacíos.
   - Casi el 95% de los valores de la variable Nombre Área Metropolitana están vacíos
@@ -57,6 +57,7 @@ Una fila promedio contiene la información que representa una división poblacio
 #### Lista de preguntas:
 1. Para interpretar los valores de latitud y longitud, ¿Utilizan la proyección Geográfica u otra proyección?
 2. ¿Porque razón hay inconsistencias y errores en los valores de división poblacional? ¿La carga la realizaron en forma manual o tienen problemas de integración de servicios o aplicaciones?
+3. ¿Es correcto que la variable Municipio/Áreas No Municipalizadas (ANM) tenga 3 valores posibles en lugar de 2?
 
 ### Tabla pibCopia
 #### Cumplimiento de las reglas de negocio:
