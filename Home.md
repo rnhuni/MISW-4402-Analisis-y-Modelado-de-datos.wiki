@@ -1,2 +1,4 @@
 * [Entrega 1: Entendimiento de datos](https://github.com/rnhuni/MISW-4402-Analisis-y-Modelado-de-datos/wiki/Entrega-1:-Entendimiento-de-datos)
 * [Entrega 2: Modelo multidimensional y base de datos ](https://github.com/rnhuni/MISW-4402-Analisis-y-Modelado-de-datos/wiki/Entrega-2:-Modelo-multidimensional-y-base-de-datos)
+* [Entrega 3: Diseñar y construir un proceso ETL (T)](https://github.com/rnhuni/MISW-4402-Analisis-y-Modelado-de-datos/wiki/Entrega-3:-Dise%C3%B1ar-y-construir-un-proceso-ETL-(T))
+* [Entrega 4: Crear un tablero de control (T)](https://github.com/rnhuni/MISW-4402-Analisis-y-Modelado-de-datos/wiki/Entrega-4:-Crear-un-tablero-de-control-(T))
